@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "prog2/class lectures/text_file_IO.md",
+                "file": "prog2/class lectures/inheritance.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "text_file_IO"
+              "title": "inheritance"
             }
           },
           {
@@ -49,8 +49,7 @@
               "title": "plan"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -84,7 +83,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#IntrotoPolymorphism",
+                "query": "abstrac",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -218,14 +217,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "80f8626bccae5420",
+  "active": "e307c8d57c47d567",
   "lastOpenFiles": [
+    "prog2/class lectures/inheritance.md",
+    "prog2/class lectures/polymorphism.md",
+    "prog2/class lectures/maps and iterators.md",
+    "prog2/class lectures/text_file_IO.md",
     "prog2/class lectures/binary_files.md",
     "prog2/project notes/project3/plan.md",
-    "prog2/class lectures/polymorphism.md",
-    "prog2/class lectures/text_file_IO.md",
     "attatchments/Pasted image 20261112002046.png",
-    "prog2/class lectures/maps and iterators.md",
     "prog2/project notes/project3",
     "prog2/class lectures/Command Line Arguments & makefile.md",
     "prog2/project notes/memory match EC.md",
@@ -240,7 +240,6 @@
     "attatchments/Pasted image 20261108232916.png",
     "attatchments/Pasted image 20261108232854.png",
     "attatchments/Pasted image 20261108232014.png",
-    "prog2/class lectures/inheritance.md",
     "Untitled.md",
     "prog2/questions from past exams.md",
     "prog2/class lectures/data structures.md",

@@ -61,7 +61,7 @@ _____
 ___
 5. #OverridingVirtualFunctions
 	1. **One Call, Three Results**
-		you can have different derived classes can use a **base function** in its own way
+		you can have different derived classes use a **base function** in its own way
 		- ie. `TakeDamage(25)` function will work differently between a `Character`, a `Knight`, and a `Wizard`
 	2. **Base-Class Implementation**
 		when you have a function that changes the **private member variables** of the *base* class, you must **reuse the implementation in derived classes instead of accessing it directly** 

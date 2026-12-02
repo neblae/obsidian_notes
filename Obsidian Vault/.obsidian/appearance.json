@@ -1,5 +1,6 @@
 {
   "theme": "obsidian",
   "accentColor": "#104805",
-  "cssTheme": "LYT Mode"
+  "cssTheme": "LYT Mode",
+  "showRibbon": true
 }
