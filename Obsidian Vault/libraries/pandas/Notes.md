@@ -52,3 +52,17 @@
 
 3. **filtering by value** 
 	-   using the *subscript operator* [] , you can filter **within the series itself** 
+	`print(series[series >= 200])` filters for values **greater than or equal to 200**
+
+4. **using dictionaries**
+	create a dictionary:
+		`calories = {"Day 1": 1750, "Day 2": 2000, "Day 3": 1700}`
+	the **Series()** constructor will use the keys as **index values** 
+		`series = pd.Series(calories)`
+	filtering for a value will **return the key and the value that was filtered:**
+		`print(series[series >= 2000])`
+		`Day 2.  2000`
+
+## DataFrames
+
+
