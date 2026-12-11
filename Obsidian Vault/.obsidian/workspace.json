@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "libraries/pandas/Notes.md",
+                "file": "learning/R/notes/part1/2- The Very Basics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Notes"
+              "title": "2- The Very Basics"
             }
           },
           {
@@ -206,12 +206,17 @@
   },
   "active": "80f8626bccae5420",
   "lastOpenFiles": [
+    "learning/R/notes/part1/project 1 - weighted dice.md",
+    "learning/R/notes/part1/2- The Very Basics.md",
+    "learning/pandas/Notes.md",
+    "learning/R/notes/part1",
+    "learning/R/notes",
+    "learning/R",
     "prog2/project notes/project3/plan.md",
     "Untitled.md",
-    "libraries/pandas/Notes.md",
     "prog2/class lectures/text_file_IO.md",
-    "libraries/pandas",
-    "libraries",
+    "learning/pandas",
+    "learning",
     "prog2/class lectures/polymorphism.md",
     "prog2/class lectures/inheritance.md",
     "prog2/class lectures/maps and iterators.md",
@@ -237,7 +242,6 @@
     "prog2/class lectures",
     "prog2/discussion lectures/File io.md",
     "prog2/discussion lectures",
-    "Welcome.md",
-    "prog2"
+    "Welcome.md"
   ]
 }
