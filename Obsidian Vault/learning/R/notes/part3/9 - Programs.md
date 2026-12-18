@@ -7,3 +7,11 @@ if (this) {
 }
 ```
 - `this` should be a **logical test** or some *expression* that returns a **bool** 
+## 9.3: else Statements 
+```
+if (this) {
+	Plan A
+} else {
+	Plan B
+}
+```
