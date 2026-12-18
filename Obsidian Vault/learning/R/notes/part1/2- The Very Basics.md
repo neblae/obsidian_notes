@@ -52,3 +52,19 @@
 			![[Pasted image 20261217191301.png|344]]
 		- transpose - [t] 
 		- determinant - [det] 
+
+## 2.3: Functions 
+- the **argument** of a function can either be:
+	- raw data
+	- an R object
+	- results of another R function 
+- some useful functions include:
+	- round()
+	- factorial()
+	- mean()
+	- sample()
+		- takes two args: a *vector* [x] and a number *size* - sample returns random *size* elements from the *vector* 
+		- sample(x = 1:4, size = 2)
+- **you can give a function as many arguments as you like as long as you separate each argument with a comma** 
+	- you also should make sure that each argument in a function has a name 
+		- sample(x = die, size = 1)
