@@ -46,3 +46,9 @@
 		2. if yes, it will repeatedly multiply the smaller vector into the larger vector
 		3. if no, it will return a warning message 
 		![[Pasted image 20261217185818.png]]
+	- **Matrix Multiplication** 
+		- inner multiplication - [% * %]
+		- outer multiplication - [% o %]
+			![[Pasted image 20261217191301.png|344]]
+		- transpose - [t] 
+		- determinant - [det] 
