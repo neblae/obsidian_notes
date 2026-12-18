@@ -104,4 +104,35 @@
 - make sure that your **returning a value from the function**
 
 ## 2.5: Arguments 
+- if you want to take in objects from **outside the body** of a function:
+```
+roll2 <- function(bones) {
+	dice <- sample(bones, size = 2, replace = TRUE)
+	sum(dice)
+}
+```
+- this way, roll2 works when *bones* is supplied:
+		roll2(bones = 1:4)
+- **what if you don't want to supply a value for the bones argument?**
+	  give the *bones* argument a default value!
+```
+roll2 <- function(bones = 1:6) {
+	dice <- sample(bones, size = 2, replace = TRUE)
+	sum(dice)
+}
+```
+- now you can supply a new value for bones, or [roll2] will use the default value if not 
+![[Pasted image 20261218171951.png]]
 
+
+## 2.6: Scripts 
+- **Editing a previously written function:**
+	- instead of deleting and rewriting an entire function, **make a script file to save code in**
+
+## rnorm vs dnorm
+- **types of distribution interest functions** - [dxxx()] vs [rxxx()]
+	- note- xxx is the name of the *distribution of interest* 
+		i.e. norm, binom, multinom 
+	- [dnorm()] calculates the normal distribution 
+		- can be used to make a graph
+	- [rnorm()] generates samples from this distribution 
