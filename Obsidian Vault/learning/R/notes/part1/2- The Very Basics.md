@@ -8,7 +8,41 @@
 	- importantly, the **answer** will show **how many lines it takes up**- in this case, the answer *2* has [1] next to it, since *1 + 1* returns [1] answer
 	- the [:] operator returns every integer between two integers 
 		- returns as a **vector** 
+		- 1:6 -> ## 1 2 3 4 5 6 
 	- If you type an **incomplete command** and press Enter, R will display a `+` prompt, which means R is **waiting for you to type the rest of your command**
 
 ## 2.2: Objects
-- 
+- an *object* stores data generated in memory 
+	- using the [<-] arrow, the generated *object* stores **whatever follows the arrow** 
+- when you ask R whats in an *object*, R **tells you on the next line** 
+- syntax:
+  ```
+  a <- 1 
+  a
+  ## 1 
+  ___
+  
+  a + 2 
+  ## 3 
+  ```
+  - you can see which *objects* you created in the **environment pane of RStudio** 
+  - **Rules For Naming Objects**
+	- a name cannot start with a number
+	- a name cannot use special symbols 
+	  ^, !, $, @, +, -, /, *
+	- R is case sensitive; [name] and [Name] are different 
+	- R will **overwrite any previous information stored in an object without asking for permission**
+		- use [ls()] to see which object names you have already used 
+
+- **Operations With Objects**
+	- R uses **element-wise execution**; when you manipulate a set of numbers, that operation will **be applied to each element in the set**
+		- i.e. `die - 1` will subtract one from each element of `die` 
+		- this also means R doesn't follow the rules of matrix multiplication
+	- **Multiple Vectors in an Operation:**
+		- R lines up vectors, and multiples each element by their index together 
+		- doing `die * die` multiplies `1*1 , 2*2, .. j*j`,  with the **resulting vector being the same length as the first two** 
+	- **What if two multiplied vectors have different lengths?** 
+		1.  R will check if the **length** of the ***short vector*** **divides evenly into the length of the *long vector*** 
+		2. if yes, it will repeatedly multiply the smaller vector into the larger vector
+		3. if no, it will return a warning message 
+		![[Pasted image 20261217185818.png]]
