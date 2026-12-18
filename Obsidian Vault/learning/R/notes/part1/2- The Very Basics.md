@@ -73,5 +73,14 @@
 	- `args(round)`
 		- `function (x, digits = 0)`
 		- in this case, *digits* is an **optional** argument as it already **comes with a default value** ; if you don't pass a value to the argument, **it will automatically use digits = 0** 
-- *Sample with Replacement*
-	- 
+- *Sample with/without Replacement*
+	- means you can only take a given sample from a set **one time** 
+		- think of rolling a dice- you can't land on two different faces in one roll, so instead you would have to **sample with replacement** (each die is independent of the other)
+		- sample(die, size = 2, replace = TRUE) 
+		- this way, you create **independent, random samples** 
+- Final **Dice Function**:
+	- `dice <- sample(die, size = 2, replace = TRUE)`
+	- this way, you can *roll* the dice by just calling [dice] on its own
+		note: this will only save the initial values rolled by the sample function; **it will not change each time you submit** [dice] **to R** 
+
+## 2.4: Writing Your Own Functions 
