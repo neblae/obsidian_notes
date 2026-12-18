@@ -67,4 +67,9 @@
 		- sample(x = 1:4, size = 2)
 - **you can give a function as many arguments as you like as long as you separate each argument with a comma** 
 	- you also should make sure that each argument in a function has a name 
-		- sample(x = die, size = 1)
+		- sample(die, size = 1)
+		- sometimes people do not use the name of the first argument 
+- If you’re not sure which names to use with a function, you can look up the function’s arguments with `args`
+	- args(round)
+		- function (x, digits = 0)
+		- in this case, digits is an **optional** argument as it already **comes with a default value** 
