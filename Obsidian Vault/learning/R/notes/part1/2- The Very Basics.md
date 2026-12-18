@@ -72,4 +72,4 @@
 - If you’re not sure which names to use with a function, you can look up the function’s arguments with `args`
 	- args(round)
 		- function (x, digits = 0)
-		- in this case, digits is an **optional** argument as it already **comes with a default value** 
+		- in this case, digits is an **optional** argument as it already **comes with a default value** ; if you don't pass a value to the argument, **it will automatically use digits = 0** 
