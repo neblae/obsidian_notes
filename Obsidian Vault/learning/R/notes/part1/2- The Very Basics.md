@@ -84,3 +84,24 @@
 		note: this will only save the initial values rolled by the sample function; **it will not change each time you submit** [dice] **to R** 
 
 ## 2.4: Writing Your Own Functions 
+- every *function* in R has **three basic parts:**
+	- a name
+	- a body of code
+	- a set of arguments
+- making a function means **replicating all three parts in a single R object** 
+- using [function()]:
+	- `my_function <- function() {}` 
+		- your code will be within the brackets [{}]
+- **making the dice roll differently each time:**
+	```
+	roll <- function() {
+	die = 1:6
+	dice = sample(die, size = 2, replace = TRUE)
+	sum(dice) 
+	}
+	```
+	- use the function by calling [roll()] 
+- make sure that your **returning a value from the function**
+
+## 2.5: Arguments 
+
