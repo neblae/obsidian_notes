@@ -33,4 +33,15 @@
 			we separate the data into two types: 
 			1. *Training dataset* - for learning model parameters
 			2. *Test dataset* - for evaluation 
-		- *Overfitting*: when the model performs well on the training set, but fails to generalize to unseen data 
+		- *Overfitting*: when the model performs well on the training set, but **fails to generalize to unseen data** 
+- [1.2.4] **Optimization Algorithms** 
+	- once you have your four components, you need an *algorithm* to findf the best parameters to minimize the loss function
+		- *gradient descent* - based on how much the loss reacts when changing the parameters by a small amount, this algorithm updates the parameter **in the direction that lowers the loss** (the opposite direction, in this case)
+
+## 1.3: Kinds of Machine Learning Problems 
+- [1.3.1] **Supervised Learning** 
+	- a dataset with both **features and labels is given** 
+	- the model will **predict the label** when given input features 
+	- each **feature-label** pair is called an *example* 
+		- can also refer to a collection of inputs 
+	- 
