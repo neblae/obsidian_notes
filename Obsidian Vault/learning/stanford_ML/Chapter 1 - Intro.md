@@ -18,3 +18,4 @@
 	- *examples* - a data point, data instance, or a sample 
 		- *examples* are made up of a set of attributes called *features*, which how models **make predictions** 
 		- in *supervised learning*, the model is trying to find **the value** of a special attribute called the *label or target*, which is **not part** of the model's input 
+		- when every *example* is characterized by the same number of 
