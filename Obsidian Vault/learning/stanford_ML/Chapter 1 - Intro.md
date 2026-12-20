@@ -18,4 +18,19 @@
 	- *examples* - a data point, data instance, or a sample 
 		- *examples* are made up of a set of attributes called *features*, which how models **make predictions** 
 		- in *supervised learning*, the model is trying to find **the value** of a special attribute called the *label or target*, which is **not part** of the model's input 
-		- when every *example* is characterized by the same number of 
+		- when every *example* is characterized by the same number of features, the **inputs** are called *fixed-length vectors* , with that constant length called the *dimensionality* of the data
+- [1.2.2] **Models** 
+	- the computational machinery for **ingesting data** of one type, and **spitting out predictions** of a possibly different type
+- [1.2.3] **Objective Functions** - How to gauge how the model is improving?
+	- *objective functions* are a formal measure of how the model is performing
+	- defined so that **lower is better**; this is why they are sometimes called *loss functions* 
+		- the most common loss function is *squared error*, or the square of the difference between the **prediction and the ground truth target** 
+	- thus, the most common objective of machine learning is to **minimize the error rate** , or the **fraction of examples that our predictions disagree with the ground truth** 
+		- objectives like *error rate* are more difficult to optimize; sometimes its better to optimize a *surrogate objective* 
+	- **Optimization:**
+		- think of the *loss* as a **function of the model's parameters** ( f(x) ) and the *training dataset* as a **constant** ( + C ); the best values of the model's parameters are found by **minimizing the loss** gathered from the training samples, or the objective function 
+		- **What if the training data doesn't accurately calibrate the model?:**
+			we separate the data into two types: 
+			1. *Training dataset* - for learning model parameters
+			2. *Test dataset* - for evaluation 
+		- *Overfitting*: when the model performs well on the training set, but fails to generalize to unseen data 
