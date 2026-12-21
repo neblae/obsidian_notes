@@ -52,7 +52,7 @@
       "enableChrome": false,
       "visibleModels": [
         "opus",
-        "fable"
+        "claude-fable-5-2[1m]"
       ],
       "modelAliases": {},
       "environmentVariables": "",
@@ -60,8 +60,8 @@
       "selectedModels": [
         {
           "value": "opus",
-          "label": "Opus 5.5",
-          "description": "For complex work and everyday tasks",
+          "label": "Opus",
+          "description": "Opus 5.5 · Best for everyday, complex tasks · $4/$20 per Mtok",
           "resolvedModel": "claude-opus-5-5",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
@@ -73,9 +73,9 @@
           ]
         },
         {
-          "value": "fable",
-          "label": "Fable 5.2",
-          "description": "For your toughest challenges",
+          "value": "claude-fable-5-2[1m]",
+          "label": "Fable",
+          "description": "Fable 5.2 · Most capable for your hardest and longest-running tasks",
           "resolvedModel": "claude-fable-5-2",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
