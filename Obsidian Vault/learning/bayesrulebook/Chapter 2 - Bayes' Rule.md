@@ -23,4 +23,7 @@ https://www.bayesrulesbook.com/chapter-2
 	- **Conditional vs unconditional probability**: 
 		Let $A$ and $B$ be two events. 
 		The *unconditional probability* of $A$ , which is $P(A)$, gives you the probability of observing $A$ happening **without having any knowledge** of $B$. 
-		Likewise, the *conditional probability* of $A$ given $B$, which is $P(A|B)$ 
+		Likewise, the *conditional probability* of $A$ given $B$, which is $P(A|B)$, gives you the probability of $A$ happening once you know that $B$ also happened
+		- $P(A|B) != P(B|A)$ 
+	- *Independent Events* 
+		- Two events $A$ and $B$ are *independent* **if and only if** $B$ occurring doesn't tell you anything about if $A$ occurs too: $P(A|B) = P(A)$ 
