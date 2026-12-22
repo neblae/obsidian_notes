@@ -24,11 +24,12 @@ https://www.bayesrulesbook.com/chapter-2
 		Let $A$ and $B$ be two events. 
 		The *unconditional probability* of $A$ , which is $P(A)$, gives you the probability of observing $A$ happening **without having any knowledge** of $B$. 
 		Likewise, the *conditional probability* of $A$ given $B$, which is $P(A|B)$, gives you the probability of $A$ happening once you know that $B$ also happened
-		- $P(A|B) != P(B|A)$ 
+		- Note: $P(A|B) != P(B|A)$ 
 	- *Independent Events* 
 		- Two events $A$ and $B$ are *independent* **if and only if** $B$ occurring doesn't tell you anything about if $A$ occurs too: $P(A|B) = P(A)$ 
+		![[Pasted image 20261222112203.png]]
 	- *Likelihood function* 
-		- Consider event $A$ , when you know that the article title uses an exclamation mark. Thus, you want to find out whether its real, $B$, or fake, $B^c$. In this case, $P(A|B)$  and $P(A|B^c)$ are being compared, but $A$ **stays the same**- you are determining the **likelihood of observing** $A$ **under different scenarios of an uncertain** $B$. 
+		- Consider event $A$ , where you know that the article title uses an exclamation mark. Thus, you want to find out whether its real, $B$, or fake, $B^c$. In this case, $P(A|B)$  and $P(A|B^c)$ are being compared, but $A$ **stays the same**- you are determining the **likelihood of observing** $A$ **under different scenarios of an uncertain** $B$. 
 		- to distinguish from when $A$ is uncertain and $B$ is known, use the likelihood function notation $L(⋅|A)$:
 			$L(B|A)=P(A|B)$ and  $L(Bc|A)=P(A|Bc)$ 
 	- **Probability vs likelihood** 
@@ -38,4 +39,17 @@ https://www.bayesrulesbook.com/chapter-2
 			$L(B|A)$ vs $L(B^c|A)$ 
 		![[Pasted image 20261222105338.png|443]]
 - [2.1.3]*Normalizing Constants*
-	- 
+	- **Calculating Joint and Conditional probabilities**
+		For events $A$ and $B$, the ***joint probability*** of $A∩B$ is calculated by weighting the **conditional probability** of $A$ given $B$, multiplied by the **marginal probability** of $B$:
+			 $P(A∩B)=P(A|B)P(B)$         [2.1]
+		When $A$ and $B$ are **independent**:
+			 $P(A∩B)=P(A)P(B)$ 
+		If you divide both sides by the **marginal probability** (assuming P(B) != 0), you get the ***conditional probability*** of $A$ given $B$: 
+			  $P(A|B)=P(A∩B)/P(B)$      [2.2] 
+		Overall, if you want to find the chance of $A$ happening, given the information $B$, you can consider the chance that **they occur together**, $P(A∩B)$, relative to the chance that $B$ **occurs at all**, $P(B)$ 
+		- you can also use these values to calculate the **total probability**: $P(A)=P(A∩B)+P(A∩Bc)$ 
+	- ***Law of Total Probability (LTP)***
+		- if you want to calculate how many articles use exclamation points:
+		$P(A)=P(A∩B)+P(A∩Bc)=P(A|B)P(B)+P(A|Bc)P(Bc)$ 
+		- in this case,  $P(A)=0.2667⋅0.4+0.0222⋅0.6=0.12$ 
+		![[Pasted image 20261222111850.png]]
