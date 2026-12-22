@@ -16,8 +16,7 @@ https://www.bayesrulesbook.com/chapter-2
 		 2. assign prior probabilities to each event
 		 3. probabilities must **sum to one** 
 - [2.1.2] **Conditional probability & likelihood**
-	- this is where you **summarize insights from the data** collected from new articles - in other words, **formalizing observations** that the [exclamation point data] is more compatible with **fake news** than with real news 
-		- if an article is **fake**, there is a 26.67% chance it **uses exclamation points** in the title; if it is real, **then** there's only a 2.22% chance is uses exclamation points
-	- in this case, this feature **changes probabilities**; the occurrence of an exclamation point depends on (**or is *conditioned* upon**) whether the article is fake
-		you can specify *conditional probabilities* given an articles fake status:
-			$P(A|B)$ = 0.2667 and $P(A|B^c)$ = 0.0222
+	- next, use the data to update our understanding: exclamation points are **more common in fake news** than in real news
+	- let $A$ = the title **uses an exclamation point**; whether $A$ happens *depends on* (is ***conditioned*** on) whether the article is fake:
+		- $P(A|B) = 0.2667$ → **26.67%** of fake articles use one
+		- $P(A|B^c) = 0.0222$ → only **2.22%** of real articles do
