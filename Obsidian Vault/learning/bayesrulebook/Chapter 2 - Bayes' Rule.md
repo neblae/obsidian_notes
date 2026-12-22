@@ -34,3 +34,8 @@ https://www.bayesrulesbook.com/chapter-2
 	- **Probability vs likelihood** 
 		- When $B$ is known, the *conditional probability function* $P(⋅|B)$ can compare the probabilities of an **unknown event**, $A$ or $A^c$ , occurring with $B$:
 			$P(A|B)$ vs $P(A^c|B)$ 
+		- When $A$ is known, the *likelihood function* $L(⋅|A)=P(A|⋅)$ shows how likely it is for data $A$ to be **correlated** with *events* $B$ or $B^c$ :
+			$L(B|A)$ vs $L(B^c|A)$ 
+		![[Pasted image 20261222105338.png|443]]
+- [2.1.3]*Normalizing Constants*
+	- 
