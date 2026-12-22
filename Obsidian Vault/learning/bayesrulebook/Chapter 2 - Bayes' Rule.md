@@ -27,3 +27,10 @@ https://www.bayesrulesbook.com/chapter-2
 		- $P(A|B) != P(B|A)$ 
 	- *Independent Events* 
 		- Two events $A$ and $B$ are *independent* **if and only if** $B$ occurring doesn't tell you anything about if $A$ occurs too: $P(A|B) = P(A)$ 
+	- *Likelihood function* 
+		- Consider event $A$ , when you know that the article title uses an exclamation mark. Thus, you want to find out whether its real, $B$, or fake, $B^c$. In this case, $P(A|B)$  and $P(A|B^c)$ are being compared, but $A$ **stays the same**- you are determining the **likelihood of observing** $A$ **under different scenarios of an uncertain** $B$. 
+		- to distinguish from when $A$ is uncertain and $B$ is known, use the likelihood function notation $L(⋅|A)$:
+			$L(B|A)=P(A|B)$ and  $L(Bc|A)=P(A|Bc)$ 
+	- **Probability vs likelihood** 
+		- When $B$ is known, the *conditional probability function* $P(⋅|B)$ can compare the probabilities of an **unknown event**, $A$ or $A^c$ , occurring with $B$:
+			$P(A|B)$ vs $P(A^c|B)$ 
