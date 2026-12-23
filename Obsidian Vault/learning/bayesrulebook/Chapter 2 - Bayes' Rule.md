@@ -32,7 +32,7 @@ https://www.bayesrulesbook.com/chapter-2
 		- Consider event $A$ , where you know that the article title uses an exclamation mark. Thus, you want to find out whether its real, $B$, or fake, $B^c$. In this case, $P(A|B)$  and $P(A|B^c)$ are being compared, but $A$ **stays the same**- you are determining the **likelihood of observing** $A$ **under different scenarios of an uncertain** $B$. 
 		- to distinguish from when $A$ is uncertain and $B$ is known, use the likelihood function notation $L(⋅|A)$:
 			$L(B|A)=P(A|B)$ and  $L(Bc|A)=P(A|Bc)$ 
-	- **Probability vs likelihood** 
+	- **Conditional Probability vs likelihood** 
 		- When $B$ is known, the *conditional probability function* $P(⋅|B)$ can compare the probabilities of an **unknown event**, $A$ or $A^c$ , occurring with $B$:
 			$P(A|B)$ vs $P(A^c|B)$ 
 		- When $A$ is known, the *likelihood function* $L(⋅|A)=P(A|⋅)$ shows how likely it is for data $A$ to be **correlated** with *events* $B$ or $B^c$ :
@@ -69,3 +69,34 @@ https://www.bayesrulesbook.com/chapter-2
 		[EXAMPLE]
 		the posterior probability that the incoming article is fake -  $P(B|A)$ = $( P(B) ) ( L(B|A) ) / P(A)$ = $0.4⋅0.2667 / 0.12$ = $0.889$ 
 		 in this case, the 12% marginal probability is the ***normalizing constant*** 
+
+
+## 2.3: Building a Bayesian model for random variables
+- [2.3.1] Prior Probability model 
+	- *random variables* - the measure of this variable is **unknown and can vary/fluctuate over time** 
+	- *probability mass function* - calculates the prior probability of each possible input value 
+	- ***Discrete probability model***: 
+		Let $Y$ be a discrete *random variable*. The probability model of $Y$ is specified by a ***probability mass function (pmf)*** $f(y)$. This pmf gives the probability of any given outcome $y$, 
+			$f(y)$ = $P(Y = y)$ 
+		with the model having the following properties:
+		- $0 <= f(y) <= 1$ for all $y$; 
+		- $∑all y$ $f(y)=1$ ; i.e., the probabilities of all possible outcomes of $y$ equal 1
+- [2.3.2] The Binomial data model 
+	 in the context of Kasparov's chess match outcomes vs Deep Blue, the data $Y$ is the number of games won out of 6:
+		- $Y$ becomes a *random variable* that can be any value between {0,6}
+		- $Y$ also depends on the win probability $π$ ; if $π$ is high, $Y$ is high, and vice versa 
+	- a *conditional probability model* can be developed to show $Y$ **depends on / is conditioned upon** the value of $π$ 
+	- ***Conditional probability model***: 
+		Let $Y$ be a discrete random variable, and $π$ be the input parameter upon which $Y$ **depends**. Then, the conditional probability model of $Y$ given $π$ is specified by the conditional *pmf* $f(y|π)$. As defined, the *pmf* gives the **conditional probability** of observing $y$ given $π$, 
+			$f(y|π)=P(Y=y|π)$ 
+		and has the following properties:
+		- $0≤f(y|π)≤1$ for all $y$; and
+		- $∑ally$  $f(y|π)$ $=1$ 
+	With the dependence of $Y$ on $π$ understood, you can make one of two assumptions: (1) **the outcome of any one game has no effect on another** (*independent*) or (2) Kasparov has an **equal probability ($π$) of winning any game in the match** (chances do not change as the match goes on)
+	- ***The Binomial Model***: 
+		Let *random* variable $Y$ be the **number of successes in a fixed number of trials** $n$. Assume that trials are *independent*, meaning the probability of success in each trial is $π$. Then, the **conditional dependence** of $Y$ on $π$ can be modeled by the ***Binomial model*** with **parameters** $n$ and $π$. 
+			$Y|π∼Bin(n,π)$ 
+		where "~" means "modeled by". Correspondingly, the ***Binomial model*** is specified by *conditional pmf*: 
+			$f(y|π)=(ny)πy(1−π)n−y for y∈{0,1,2,…,n}$  [2.7]
+			where $(ny)=n! / y!(n−y)!$ 
+		as an example, if Kasparov's chances of winning were pi = 0.8, he would have a 26% chance of winning all y = 6 games, and a ~0% chance of losing all y = 0 games 
