@@ -42,6 +42,7 @@ https://www.bayesrulesbook.com/chapter-2
 	- **Calculating Joint and Conditional probabilities**
 		For events $A$ and $B$, the ***joint probability*** of $A∩B$ is calculated by weighting the **conditional probability** of $A$ given $B$, multiplied by the **marginal probability** of $B$:
 			 $P(A∩B)=P(A|B)P(B)$         [2.1]
+			 $P(A∩B)=P(A|B)P(B)$ = $0.2667⋅0.4$ = $0.1067$ 
 		When $A$ and $B$ are **independent**:
 			 $P(A∩B)=P(A)P(B)$ 
 		If you divide both sides by the **marginal probability** (assuming P(B) != 0), you get the ***conditional probability*** of $A$ given $B$: 
@@ -60,4 +61,9 @@ https://www.bayesrulesbook.com/chapter-2
 		 $(0.1067 / 0.12 )$ = $88.9$% of articles with ! are fake 
 	- ***Bayes Rule***
 		For events $A$ and $B$, the ***posterior probability*** of $B$ given $A$ is calculated by combining the **likelihood function** ($L(B/B^c|A)=P(A|B/B^c)$):
-		 $P(B|A)$ = $P(A∩B)/P(A)$ = $P(B)L(B|A)/P(A)$ 
+		 $P(B|A)$ = $P(A∩B)/P(A)$ = $P(B)L(B|A)/P(A)$ [2.4]
+		and the ***LTP***:
+		 $P(A)=P(B)L(B|A)+P(Bc)L(Bc|A)$  [2.5]
+		for a **final rule**:
+			$posterior=prior ⋅ likelihood$ / $normalizing constant$
+		 
