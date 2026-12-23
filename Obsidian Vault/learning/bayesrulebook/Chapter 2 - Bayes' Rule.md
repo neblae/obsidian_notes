@@ -97,6 +97,6 @@ https://www.bayesrulesbook.com/chapter-2
 		Let *random* variable $Y$ be the **number of successes in a fixed number of trials** $n$. Assume that trials are *independent*, meaning the probability of success in each trial is $π$. Then, the **conditional dependence** of $Y$ on $π$ can be modeled by the ***Binomial model*** with **parameters** $n$ and $π$. 
 			$Y|π∼Bin(n,π)$ 
 		where "~" means "modeled by". Correspondingly, the ***Binomial model*** is specified by *conditional pmf*: 
-			$f(y|π)=(ny)πy(1−π)n−y for y∈{0,1,2,…,n}$  [2.7]
+			$f(y|π)=(ny)πy(1−π)n−y$ for $y∈{0,1,2,…,n}$  [2.7]
 			where $(ny)=n! / y!(n−y)!$ 
 		as an example, if Kasparov's chances of winning were pi = 0.8, he would have a 26% chance of winning all y = 6 games, and a ~0% chance of losing all y = 0 games 
