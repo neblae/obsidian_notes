@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "learning/bayesrulebook/Chapter 2 - Bayes' Rule.md",
+                "file": "learning/R/notes/part1/2 - The Very Basics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapter 2 - Bayes' Rule"
+              "title": "2 - The Very Basics"
             }
           },
           {
@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "prog2/project notes/project3/plan.md",
+                "file": "learning/bayesrulebook/Chapter 2 - Bayes' Rule.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "plan"
+              "title": "Chapter 2 - Bayes' Rule"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -204,11 +205,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "80f8626bccae5420",
+  "active": "dbeca5509627db64",
   "lastOpenFiles": [
-    "attatchments/Pasted image 20261222112203.png",
-    "prog2/project notes/project3/plan.md",
+    "learning/R/notes/part1/2 - The Very Basics.md",
+    "learning/R/notes/part1/project 1 - weighted dice.md",
+    "learning/R/notes/part3/11 - Loops.md",
+    "learning/R/notes/part3/9 - Programs.md",
     "learning/bayesrulebook/Chapter 2 - Bayes' Rule.md",
+    "prog2/project notes/project3/plan.md",
+    "attatchments/Pasted image 20261222112203.png",
     "attatchments/Pasted image 20261222111850.png",
     "attatchments/Pasted image 20261222105338.png",
     "learning/stanford_ML/Chapter 1 - Intro.md",
@@ -216,11 +221,7 @@
     "learning/bayesrulebook",
     "attatchments/Pasted image 20261221153853.png",
     "attatchments/Pasted image 20261221152206.png",
-    "learning/R/notes/part1/2 - The Very Basics.md",
     "learning/stanford_ML",
-    "learning/R/notes/part1/project 1 - weighted dice.md",
-    "learning/R/notes/part3/9 - Programs.md",
-    "learning/R/notes/part3/11 - Loops.md",
     "attatchments/Pasted image 20261219124220.png",
     "attatchments/Pasted image 20261219124054.png",
     "learning/R/notes/part3",
@@ -239,7 +240,6 @@
     "prog2/class lectures/inheritance.md",
     "prog2/class lectures/maps and iterators.md",
     "prog2/class lectures/binary_files.md",
-    "attatchments/Pasted image 20261112002046.png",
     "prog2/project notes/project3",
     "prog2/class lectures/Command Line Arguments & makefile.md",
     "prog2/project notes/memory match EC.md",

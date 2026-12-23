@@ -66,4 +66,6 @@ https://www.bayesrulesbook.com/chapter-2
 		 $P(A)=P(B)L(B|A)+P(Bc)L(Bc|A)$  [2.5]
 		for a **final rule**:
 			$posterior=prior ⋅ likelihood$ / $normalizing constant$
-		 
+		[EXAMPLE]
+		the posterior probability that the incoming article is fake -  $P(B|A)$ = $( P(B) ) ( L(B|A) ) / P(A)$ = $0.4⋅0.2667 / 0.12$ = $0.889$ 
+		 in this case, the 12% marginal probability is the ***normalizing constant*** 
