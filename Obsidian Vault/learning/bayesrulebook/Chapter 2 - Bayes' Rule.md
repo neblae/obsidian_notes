@@ -52,4 +52,12 @@ https://www.bayesrulesbook.com/chapter-2
 		- if you want to calculate how many articles use exclamation points:
 		$P(A)=P(A∩B)+P(A∩Bc)=P(A|B)P(B)+P(A|Bc)P(Bc)$ 
 		- in this case,  $P(A)=0.2667⋅0.4+0.0222⋅0.6=0.12$ 
+	
 		![[Pasted image 20261222111850.png]]
+- [2.1.4] **Posterior probability model via Bayes' Rule**
+	- to determine **the probability that the latest article is fake**, you must first calculate the ***poster probability*** given it uses *exclamation marks* , $P(B|A)$ 
+		looking at row $A$ (all articles with an *exclamation mark*), and dividing by the total (0.12) you can determine there is a 88.9% ***posterior probability*** that it is *fake!* 
+		 $(0.1067 / 0.12 )$ = $88.9$% of articles with ! are fake 
+	- ***Bayes Rule***
+		For events $A$ and $B$, the ***posterior probability*** of $B$ given $A$ is calculated by combining the **likelihood function** ($L(B/B^c|A)=P(A|B/B^c)$):
+		 $P(B|A)$ = $P(A∩B)/P(A)$ = $P(B)L(B|A)/P(A)$ 
