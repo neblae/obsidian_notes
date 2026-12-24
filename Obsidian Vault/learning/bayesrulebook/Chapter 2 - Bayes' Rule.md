@@ -99,4 +99,20 @@ https://www.bayesrulesbook.com/chapter-2
 		where "~" means "modeled by". Correspondingly, the ***Binomial model*** is specified by *conditional pmf*: 
 			$f(y|π)=(ny)πy(1−π)n−y$ for $y∈{0,1,2,…,n}$  [2.7]
 			where $(ny)=n! / y!(n−y)!$ 
-		as an example, if Kasparov's chances of winning were pi = 0.8, he would have a 26% chance of winning all y = 6 games, and a ~0% chance of losing all y = 0 games 
+		as an example, if Kasparov's chances of winning were pi = 0.8, he would have a 26% chance of winning all y = 6 games, and a ~0% chance of losing all y = 0 games ![[Pasted image 20261223185356.png]]
+	- [2.3.3] **The Binomial likelihood function** 
+		- The *Binomial* makes a theoretical model of the data $Y$ that **might occur (how likely)**  
+			- given a **specific outcome**, what are the chances it will happen?
+		 **Example**: Kasparov only wins **one game** of the six ($Y = 1$)
+			how **likely** is Kapsarov to only win **one game** given his chances to win ($π$) ?
+			$L(π|y=1)$ for any win probability $π$ $∈{0.2,0.5,0.8}$
+			$L(π|y=1)=f(y=1|π)=(61)π1(1−π)6−1=6π(1−π)5$ 
+		- **IMPORTANT:** 
+			1. here, the *likelihood* is examining different **win chances** given a **specific outcome**; this is not like how the conditional pmf of $Y$ looks at at the chances of a **specific outcome** given a random **win chance**
+			2. the *likelihood* function **doesn't sum to one across pi**; it is **NOT** a probability model ![[Pasted image 20261223190416.png]]- this shows that, since he only had one win, it was likely that he only had a 0.2 win chance to win anyway, since its **most likely** that the true win chance was closest to 0.2 
+		- **Probability mass functions vs likelihood functions**
+			- When $π$ is known, the *conditional pmf* $f(⋅|π)$ can compare **probabilities** of different possible values of data $Y$ occurring with $π$
+				$f(y1|π)$ vs $f(y2|π)$
+			- When $Y = y$ is known, the *likelihood function* $L(⋅|y)=f(y|⋅)$ can compare the **relative likelihood** that observing data $y$ occur under different possible values of $π$
+				$L(π1|y)$ vs $L(π2|y)$ 
+			Thus, $L(⋅|y)$ should be used when you want to see how likely data Y is given different pi values 
