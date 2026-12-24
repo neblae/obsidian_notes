@@ -116,3 +116,6 @@ https://www.bayesrulesbook.com/chapter-2
 			- When $Y = y$ is known, the *likelihood function* $L(⋅|y)=f(y|⋅)$ can compare the **relative likelihood** that observing data $y$ occur under different possible values of $π$
 				$L(π1|y)$ vs $L(π2|y)$ 
 			Thus, $L(⋅|y)$ should be used when you want to see how likely data Y is given different pi values 
+- [2.3.4] *Normalizing constant* 
+	- **balances prior and likelihood information** for the Bayes' Rules 
+	- To find the *normalizing constant*, we must find the **total probability** that Kasparov would win $Y = 1$ game across **all possible win probabilities** (i.e., you know both the outcome and the different win probabilities)
